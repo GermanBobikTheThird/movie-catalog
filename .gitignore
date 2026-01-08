@@ -1,0 +1,6 @@
+__pycache__/
+/.vscode/
+/media/*
+db.sqlite3
+superuser.txt
+venv
